@@ -1,0 +1,24 @@
+...................................................
+1.
+TITLU : CV
+DESCRIERE : adaugare acest proiect
+DEADLINE(YY-MM-DD) : 2025-07-28
+EXPIRAT : NU
+ID: 0
+PRIORITATE : MICA
+FINALIZAT: NU
+AU MAI RAMAS 0 ZILE!
+...................................................
+
+2.
+TITLU : github
+DESCRIERE : incarca codurile pe github
+DEADLINE(YY-MM-DD) : 2025-07-31
+EXPIRAT : NU
+ID: 1
+PRIORITATE : MEDIE
+FINALIZAT: NU
+AU MAI RAMAS 3 ZILE!
+...................................................
+
+Numar de task-uri : 2
